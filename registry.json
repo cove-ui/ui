@@ -7,7 +7,7 @@
       "name": "theme",
       "type": "registry:theme",
       "title": "Cove theme",
-      "description": "Ember and Stone colour tokens, squircle radius scale, shadows and Geist type, in light and dark.",
+      "description": "Ember and Stone colour tokens, squircle radius scale and shadows, in light and dark.",
       "cssVars": {
         "theme": {
           "color-ember-50": "#FEF3EF",
@@ -67,9 +67,7 @@
           "radius-sm": "10px",
           "radius-md": "12px",
           "radius-lg": "18px",
-          "radius-xl": "24px",
-          "font-sans": "var(--font-geist-sans), \"Geist\", ui-sans-serif, system-ui, sans-serif",
-          "font-mono": "var(--font-geist-mono), \"Geist Mono\", ui-monospace, monospace"
+          "radius-xl": "24px"
         },
         "light": {
           "cove-canvas": "#F8F7F5",

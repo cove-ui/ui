@@ -56,7 +56,7 @@ Every colour, radius, shadow and font lives in one file: [`registry/cove/tokens.
 - Semantic tokens such as `surface`, `fg`, `fg-muted`, `line`, `brand`, `danger`, each with a light and dark value
 - Tailwind utilities like `bg-surface`, `text-fg-muted`, `border-line`, `bg-brand`
 - Radius scale `xs 6 · sm 10 · md 12 · lg 18 · xl 24`
-- Geist and Geist Mono
+- Designed for Geist and Geist Mono. The theme leaves fonts to your project; new Next.js and shadcn projects already use Geist.
 
 Dark mode follows the `.dark` class, like shadcn.
 
