@@ -1,0 +1,238 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "cove",
+  "homepage": "https://cove.kainee.pro",
+  "items": [
+    {
+      "name": "theme",
+      "type": "registry:theme",
+      "title": "Cove theme",
+      "description": "Ember and Stone colour tokens, squircle radius scale, shadows and Geist type, in light and dark.",
+      "cssVars": {
+        "theme": {
+          "color-ember-50": "#FEF3EF",
+          "color-ember-100": "#FDE2D8",
+          "color-ember-200": "#FAC3AF",
+          "color-ember-300": "#F59B7D",
+          "color-ember-400": "#EC7650",
+          "color-ember-500": "#E2532D",
+          "color-ember-600": "#C9411D",
+          "color-ember-700": "#A53419",
+          "color-ember-800": "#822A17",
+          "color-ember-900": "#5E2013",
+          "color-stone-0": "#FFFFFF",
+          "color-stone-25": "#FCFBFA",
+          "color-stone-50": "#F8F7F5",
+          "color-stone-100": "#F1EFEC",
+          "color-stone-150": "#E8E5E1",
+          "color-stone-200": "#DDD9D4",
+          "color-stone-300": "#C7C2BC",
+          "color-stone-400": "#A39D96",
+          "color-stone-500": "#78726C",
+          "color-stone-600": "#625D57",
+          "color-stone-700": "#45413C",
+          "color-stone-800": "#2E2B28",
+          "color-stone-850": "#24221F",
+          "color-stone-900": "#1A1917",
+          "color-stone-950": "#11100F",
+          "color-canvas": "var(--cove-canvas)",
+          "color-surface": "var(--cove-surface)",
+          "color-surface-subtle": "var(--cove-surface-subtle)",
+          "color-surface-hover": "var(--cove-surface-hover)",
+          "color-line": "var(--cove-line)",
+          "color-line-strong": "var(--cove-line-strong)",
+          "color-fg": "var(--cove-fg)",
+          "color-fg-secondary": "var(--cove-fg-secondary)",
+          "color-fg-muted": "var(--cove-fg-muted)",
+          "color-icon": "var(--cove-icon)",
+          "color-brand": "var(--cove-brand)",
+          "color-brand-hover": "var(--cove-brand-hover)",
+          "color-brand-subtle": "var(--cove-brand-subtle)",
+          "color-brand-fg": "var(--cove-brand-fg)",
+          "color-on-brand": "var(--cove-on-brand)",
+          "color-focus": "var(--cove-focus)",
+          "color-success": "var(--cove-success)",
+          "color-success-subtle": "var(--cove-success-subtle)",
+          "color-success-fg": "var(--cove-success-fg)",
+          "color-warning": "var(--cove-warning)",
+          "color-warning-subtle": "var(--cove-warning-subtle)",
+          "color-warning-fg": "var(--cove-warning-fg)",
+          "color-danger": "var(--cove-danger)",
+          "color-danger-hover": "var(--cove-danger-hover)",
+          "color-danger-subtle": "var(--cove-danger-subtle)",
+          "color-danger-fg": "var(--cove-danger-fg)",
+          "shadow-raised": "var(--cove-shadow-raised)",
+          "shadow-overlay": "var(--cove-shadow-overlay)",
+          "radius-xs": "6px",
+          "radius-sm": "10px",
+          "radius-md": "12px",
+          "radius-lg": "18px",
+          "radius-xl": "24px",
+          "font-sans": "var(--font-geist-sans), \"Geist\", ui-sans-serif, system-ui, sans-serif",
+          "font-mono": "var(--font-geist-mono), \"Geist Mono\", ui-monospace, monospace"
+        },
+        "light": {
+          "cove-canvas": "#F8F7F5",
+          "cove-surface": "#FFFFFF",
+          "cove-surface-subtle": "#F8F7F5",
+          "cove-surface-hover": "#F1EFEC",
+          "cove-line": "#E8E5E1",
+          "cove-line-strong": "#DDD9D4",
+          "cove-fg": "#1A1917",
+          "cove-fg-secondary": "#625D57",
+          "cove-fg-muted": "#78726C",
+          "cove-icon": "#625D57",
+          "cove-brand": "#C9411D",
+          "cove-brand-hover": "#A53419",
+          "cove-brand-subtle": "#FEF3EF",
+          "cove-brand-fg": "#A53419",
+          "cove-on-brand": "#FFFFFF",
+          "cove-focus": "#E2532D",
+          "cove-success": "#2E9A5B",
+          "cove-success-subtle": "#E9F5EE",
+          "cove-success-fg": "#1C6B3F",
+          "cove-warning": "#D18E1D",
+          "cove-warning-subtle": "#FBF2E2",
+          "cove-warning-fg": "#8A5A0B",
+          "cove-danger": "#B8213F",
+          "cove-danger-hover": "#991A34",
+          "cove-danger-subtle": "#FCE9ED",
+          "cove-danger-fg": "#94192F",
+          "cove-shadow-raised": "0 1px 2px rgb(26 25 23 / 0.05), 0 1px 1px rgb(26 25 23 / 0.03)",
+          "cove-shadow-overlay": "0 8px 24px -6px rgb(26 25 23 / 0.12), 0 2px 6px rgb(26 25 23 / 0.05)"
+        },
+        "dark": {
+          "cove-canvas": "#11100F",
+          "cove-surface": "#1A1917",
+          "cove-surface-subtle": "#24221F",
+          "cove-surface-hover": "#2E2B28",
+          "cove-line": "#2E2B28",
+          "cove-line-strong": "#45413C",
+          "cove-fg": "#F8F7F5",
+          "cove-fg-secondary": "#C7C2BC",
+          "cove-fg-muted": "#A39D96",
+          "cove-icon": "#C7C2BC",
+          "cove-brand": "#E2532D",
+          "cove-brand-hover": "#EC7650",
+          "cove-brand-subtle": "#2C1A14",
+          "cove-brand-fg": "#F59B7D",
+          "cove-on-brand": "#FFFFFF",
+          "cove-focus": "#EC7650",
+          "cove-success": "#3DB26E",
+          "cove-success-subtle": "#16271D",
+          "cove-success-fg": "#7FD3A1",
+          "cove-warning": "#E0A03A",
+          "cove-warning-subtle": "#2A2112",
+          "cove-warning-fg": "#F0C068",
+          "cove-danger": "#D9405F",
+          "cove-danger-hover": "#E25B77",
+          "cove-danger-subtle": "#2E151B",
+          "cove-danger-fg": "#F29AAE",
+          "cove-shadow-raised": "0 1px 2px rgb(0 0 0 / 0.4)",
+          "cove-shadow-overlay": "0 10px 30px -8px rgb(0 0 0 / 0.6), 0 2px 6px rgb(0 0 0 / 0.35)"
+        }
+      },
+      "css": {
+        "@utility squircle": {
+          "corner-shape": "squircle"
+        },
+        "@layer base": {
+          "body": {
+            "background-color": "var(--cove-canvas)",
+            "color": "var(--cove-fg)"
+          }
+        }
+      }
+    },
+    {
+      "name": "button",
+      "type": "registry:ui",
+      "title": "Button",
+      "description": "Primary, secondary, soft, ghost and danger buttons in three sizes.",
+      "dependencies": [
+        "radix-ui",
+        "class-variance-authority"
+      ],
+      "registryDependencies": [
+        "https://cove.kainee.pro/r/theme.json"
+      ],
+      "files": [
+        {
+          "path": "registry/cove/ui/button.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "input",
+      "type": "registry:ui",
+      "title": "Input",
+      "description": "Text input with focus and invalid states.",
+      "dependencies": [],
+      "registryDependencies": [
+        "https://cove.kainee.pro/r/theme.json"
+      ],
+      "files": [
+        {
+          "path": "registry/cove/ui/input.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "checkbox",
+      "type": "registry:ui",
+      "title": "Checkbox",
+      "description": "Accessible checkbox built on Radix.",
+      "dependencies": [
+        "radix-ui",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://cove.kainee.pro/r/theme.json"
+      ],
+      "files": [
+        {
+          "path": "registry/cove/ui/checkbox.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "switch",
+      "type": "registry:ui",
+      "title": "Switch",
+      "description": "On and off toggle built on Radix.",
+      "dependencies": [
+        "radix-ui"
+      ],
+      "registryDependencies": [
+        "https://cove.kainee.pro/r/theme.json"
+      ],
+      "files": [
+        {
+          "path": "registry/cove/ui/switch.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "badge",
+      "type": "registry:ui",
+      "title": "Badge",
+      "description": "Status label in brand, success, warning, danger and neutral tones.",
+      "dependencies": [
+        "class-variance-authority"
+      ],
+      "registryDependencies": [
+        "https://cove.kainee.pro/r/theme.json"
+      ],
+      "files": [
+        {
+          "path": "registry/cove/ui/badge.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    }
+  ]
+}

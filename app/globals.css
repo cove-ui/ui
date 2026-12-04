@@ -1,0 +1,4 @@
+@import "tailwindcss";
+@import "../registry/cove/styles/cove.css";
+
+@source "../registry";
