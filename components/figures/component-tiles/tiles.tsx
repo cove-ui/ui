@@ -26,11 +26,11 @@ interface Tile {
 }
 
 const TILES: Tile[] = [
-  { id: "button", row: 2, col: 0, name: "Button", href: "/preview#button", ember: true, demo: <Button tabIndex={-1}>Save</Button> },
-  { id: "input", row: 1, col: 0, name: "Input", href: "/preview#input", demo: <Input tabIndex={-1} readOnly defaultValue="ada@cove.dev" aria-label="Example input" /> },
-  { id: "checkbox", row: 2, col: 1, name: "Checkbox", href: "/preview#checkbox", demo: <Checkbox tabIndex={-1} defaultChecked aria-label="Example checkbox" /> },
-  { id: "switch", row: 0, col: 0, name: "Switch", href: "/preview#switch", demo: <Switch tabIndex={-1} defaultChecked aria-label="Example switch" /> },
-  { id: "badge", row: 2, col: 2, name: "Badge", href: "/preview#badge", demo: <Badge tone="success" dot>Active</Badge> },
+  { id: "button", row: 2, col: 0, name: "Button", href: "/docs/components/button", ember: true, demo: <Button tabIndex={-1}>Save</Button> },
+  { id: "input", row: 1, col: 0, name: "Input", href: "/docs/components/input", demo: <Input tabIndex={-1} readOnly defaultValue="ada@cove.dev" aria-label="Example input" /> },
+  { id: "checkbox", row: 2, col: 1, name: "Checkbox", href: "/docs/components/checkbox", demo: <Checkbox tabIndex={-1} defaultChecked aria-label="Example checkbox" /> },
+  { id: "switch", row: 0, col: 0, name: "Switch", href: "/docs/components/switch", demo: <Switch tabIndex={-1} defaultChecked aria-label="Example switch" /> },
+  { id: "badge", row: 2, col: 2, name: "Badge", href: "/docs/components/badge", demo: <Badge tone="success" dot>Active</Badge> },
   { id: "forms", row: 1, col: 1, name: "Forms", soon: "Select, Textarea, Radio, Label" },
   { id: "navigation", row: 0, col: 1, name: "Navigation and display", soon: "Tabs, Avatar, Card, Progress, Tooltip" },
   { id: "overlays", row: 1, col: 2, name: "Overlays", soon: "Dropdown menu, Dialog, Toast" },
@@ -64,7 +64,7 @@ export function ComponentTiles() {
               style={{ "--row": tile.row + 1, "--col": tile.col + 1, "--order": ORDER.indexOf(tile.id) } as React.CSSProperties}
               className={tile.soon ? "ct-tile ct-flat" : tile.ember ? "ct-tile ct-tall ct-ember" : "ct-tile ct-tall"}>
               {tile.href ? (
-                <Link href={tile.href} className="ct-link" aria-label={`${tile.name}, open in the preview`}>
+                <Link href={tile.href} className="ct-link" aria-label={`${tile.name}, open the docs`}>
                   <TileFace tile={tile} />
                 </Link>
               ) : (

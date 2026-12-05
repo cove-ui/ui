@@ -2,23 +2,25 @@ import Link from "next/link";
 import { ArrowUpRightIcon } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
+import { CoveMark } from "@/components/brand/logo";
 import { ThemeToggle } from "./theme-toggle";
 
 export const GITHUB = "https://github.com/cove-ui/ui";
+/** The Figma Community file. Leave null until it is published; the page then shows "coming soon". */
+export const FIGMA_COMMUNITY: string | null = null;
 
 export function Wordmark() {
   return (
     <span className="flex items-center gap-2">
-      <span aria-hidden className="squircle block size-[18px] rounded-[6px] bg-brand" />
+      <CoveMark className="size-[22px] text-brand" />
       <span className="text-[15px] font-medium tracking-[-0.01em] text-fg">Cove UI</span>
     </span>
   );
 }
 
 const LINKS = [
-  { href: "/#components", label: "Components" },
-  { href: "/#foundations", label: "Foundations" },
-  { href: "/#roadmap", label: "Roadmap" },
+  { href: "/docs", label: "Docs" },
+  { href: "/#figma", label: "Figma kit" },
 ];
 
 export function Nav() {
@@ -29,7 +31,7 @@ export function Nav() {
           <Wordmark />
         </Link>
         <div className="flex items-center gap-1">
-          <ul className="hidden items-center gap-1 md:flex">
+          <ul className="flex items-center gap-0.5 sm:gap-1">
             {LINKS.map((link) => (
               <li key={link.href}>
                 <Button asChild variant="ghost" size="sm">
@@ -38,9 +40,6 @@ export function Nav() {
               </li>
             ))}
           </ul>
-          <Button asChild variant="ghost" size="sm">
-            <Link href="/preview">Preview</Link>
-          </Button>
           <Button asChild variant="ghost" size="sm" className="hidden sm:inline-flex">
             <a href={GITHUB} target="_blank" rel="noreferrer">
               GitHub

@@ -10,7 +10,8 @@ import { TokenPressFigure } from "@/components/figures/token-press/figure";
 import { CopyButton } from "@/components/landing/copy-button";
 import { Foundations } from "@/components/landing/foundations";
 import { InstallTabs } from "@/components/landing/install-tabs";
-import { GITHUB, Nav, Wordmark } from "@/components/landing/nav";
+import { FIGMA_COMMUNITY, GITHUB, Nav, Wordmark } from "@/components/landing/nav";
+import { CoveMark } from "@/components/brand/logo";
 import { Card, Code, Section, SectionHeader } from "@/components/landing/section";
 
 const INSTALL = "npx shadcn@latest add https://cove.kainee.pro/r/button.json";
@@ -46,6 +47,12 @@ const PRINCIPLES = [
   { title: "Calm and light", text: "Small type, generous spacing, lighter headings, nothing a real product wouldn't have." },
   { title: "Progressive enhancement", text: "Squircles where the browser supports them, round corners everywhere else." },
   { title: "Respect the host project", text: "The theme leaves alone what it doesn't need to own, such as fonts." },
+];
+
+const FIGMA_PAGES = [
+  { name: "Foundations", text: "Variables for colour (light and dark), radius, space and type, plus text and effect styles" },
+  { name: "Components", text: "Every state of each component, with properties named exactly like the React props" },
+  { name: "Use cases", text: "Settings and billing, an analytics dashboard, sign-in and onboarding, in light and dark" },
 ];
 
 type Status = "done" | "waiting" | "next" | "planned" | "later";
@@ -178,8 +185,8 @@ export default function Page() {
                 <p>Small and finished over big and rough. Each component ships with every state, in light and dark, and the next batches follow the same rule.</p>
               </SectionHeader>
               <Button asChild variant="secondary">
-                <Link href="/preview">
-                  Open the preview
+                <Link href="/docs">
+                  Read the docs
                   <ArrowRightIcon />
                 </Link>
               </Button>
@@ -197,7 +204,7 @@ export default function Page() {
                   {BUILT.map((item) => (
                     <li key={item.name} className="flex flex-col gap-1 py-3 last:pb-0 sm:flex-row sm:items-baseline sm:gap-4">
                       <Link
-                        href={`/preview#${item.name.toLowerCase()}`}
+                        href={`/docs/components/${item.name.toLowerCase()}`}
                         className="w-24 shrink-0 text-sm font-medium text-fg underline-offset-4 outline-none hover:underline focus-visible:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-focus"
                       >
                         {item.name}
@@ -263,6 +270,59 @@ export default function Page() {
               </ol>
             </div>
             <StudioFigure />
+          </div>
+        </Section>
+
+        {/* Figma kit */}
+        <Section id="figma" className="border-t border-line">
+          <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-2 lg:gap-14">
+            <div className="flex flex-col gap-8">
+              <SectionHeader id="figma" eyebrow="Figma kit" title="The same system, in Figma">
+                <p>
+                  A free Figma file with the same tokens and components, published on the Figma Community. Variable names match tokens.json and component
+                  properties match the React props, so a design hands over to code without translation.
+                </p>
+              </SectionHeader>
+              <div className="flex flex-wrap items-center gap-3">
+                {FIGMA_COMMUNITY ? (
+                  <Button asChild size="lg">
+                    <a href={FIGMA_COMMUNITY} target="_blank" rel="noreferrer">
+                      Open on Figma Community
+                      <ArrowUpRightIcon />
+                    </a>
+                  </Button>
+                ) : (
+                  <>
+                    <Button size="lg" variant="secondary" disabled>
+                      Coming to Figma Community
+                    </Button>
+                    <Badge tone="warning" dot>
+                      In progress
+                    </Badge>
+                  </>
+                )}
+              </div>
+            </div>
+            <Card className="p-0 sm:p-0">
+              <div className="flex items-center gap-3 border-b border-line px-5 py-4">
+                <CoveMark className="size-9 text-brand" face="var(--cove-surface)" />
+                <div className="flex flex-col">
+                  <span className="text-sm font-medium text-fg">Cove UI kit</span>
+                  <span className="font-mono text-xs text-fg-muted">Figma Community · free</span>
+                </div>
+              </div>
+              <ol className="divide-y divide-line">
+                {FIGMA_PAGES.map((page, index) => (
+                  <li key={page.name} className="grid grid-cols-[28px_minmax(0,1fr)] gap-3 px-5 py-3.5">
+                    <span className="pt-0.5 font-mono text-xs text-fg-muted">{String(index + 1).padStart(2, "0")}</span>
+                    <div className="flex flex-col gap-0.5">
+                      <span className="text-sm font-medium text-fg">{page.name}</span>
+                      <span className="text-[13px] leading-[18px] text-fg-secondary">{page.text}</span>
+                    </div>
+                  </li>
+                ))}
+              </ol>
+            </Card>
           </div>
         </Section>
 
