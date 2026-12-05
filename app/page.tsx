@@ -96,7 +96,7 @@ export default function Page() {
             <Badge tone="brand" dot>
               v0.1 · MIT
             </Badge>
-            <h1 id="hero-title" className="max-w-[560px] text-[40px] leading-[48px] font-[450] tracking-[-0.02em] text-fg md:text-[52px] md:leading-[60px]">
+            <h1 id="hero-title" className="max-w-[560px] text-[40px] leading-[44px] font-[450] tracking-[-0.045em] text-fg md:text-[52px] md:leading-[56px]">
               A calm React design system you copy, keep and make your own.
             </h1>
             <p className="max-w-[480px] text-base leading-6 text-fg-secondary">
