@@ -1,0 +1,28 @@
+.ip-plate { padding: 40px 10px 38px; }
+.ip-svg { display: block; width: 100%; height: auto; aspect-ratio: 420 / 336; overflow: visible; cursor: pointer; touch-action: manipulation; user-select: none; -webkit-user-select: none; }
+.ip-svg:focus-visible { outline: 2px solid var(--cove-focus); outline-offset: 6px; border-radius: 12px; }
+.ip-face { fill: var(--ill-top); stroke: var(--ill-line); stroke-width: 1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+.ip-front { fill: var(--ill-mid-2); }
+.ip-side { fill: var(--ill-dark); }
+.ip-detail { fill: none; stroke: var(--ill-line-soft); stroke-width: 1; vector-effect: non-scaling-stroke; stroke-linecap: round; stroke-linejoin: round; }
+.ip-screw { fill: var(--ill-line-soft); }
+.ip-shadow { fill: var(--ill-shadow); }
+.ip-engrave { font-family: var(--font-mono); font-size: 6px; letter-spacing: 0.12em; fill: var(--ill-line-soft); text-transform: uppercase; }
+.ip-cap { font-family: var(--font-mono); font-size: 8.5px; font-weight: 500; letter-spacing: 0.08em; fill: var(--ill-line); }
+.ip-bezel { fill: var(--ill-mid); stroke: var(--ill-line-soft); stroke-width: 1; vector-effect: non-scaling-stroke; }
+.ip-glass { fill: var(--ill-plate); stroke: var(--ill-line); stroke-width: 1; vector-effect: non-scaling-stroke; }
+.ip-screen { font-family: var(--font-mono); font-size: 7.2px; fill: var(--ill-line); white-space: pre; }
+.ip-ok { fill: var(--ill-line); font-weight: 600; }
+.ip-cursor { fill: var(--ill-live); animation: ip-blink 1.1s steps(1, end) infinite; }
+.ip-led { fill: var(--ill-line-faint); transition: fill 120ms ease; }
+.ip-svg[data-running] .ip-led { fill: var(--ill-live); }
+.ip-key { transition: transform 60ms ease-out; }
+.ip-key:hover .ip-top { fill: var(--ill-mid); }
+.ip-down { transform: translateY(4px); }
+.ip-down .ip-face { stroke: var(--ill-live); }
+.ip-down .ip-cap { fill: var(--ill-live); }
+@keyframes ip-blink { 50% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .ip-cursor { animation: none; }
+  .ip-key { transition: none; }
+}

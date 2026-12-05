@@ -1,0 +1,93 @@
+/*
+  Illustration palette for the landing page figures.
+  Every figure reads its tones from these variables, so the .dark class switches them.
+  Stone and Ember only (brief section 6). Ember marks the one part to watch.
+*/
+:root {
+  --ill-page: #f8f7f5; /* stone 50 */
+  --ill-plate: #fcfbfa; /* stone 25 */
+  --ill-top: #ffffff; /* stone 0 */
+  --ill-mid: #f1efec; /* stone 100 */
+  --ill-mid-2: #e8e5e1; /* stone 150 */
+  --ill-dark: #ddd9d4; /* stone 200 */
+  --ill-dark-2: #c7c2bc; /* stone 300 */
+  --ill-line: #625d57; /* stone 600 */
+  --ill-line-soft: #a39d96; /* stone 400 */
+  --ill-line-faint: #ddd9d4; /* stone 200 */
+  --ill-live: #e2532d; /* ember 500 */
+  --ill-live-deep: #c9411d; /* ember 600 */
+  --ill-live-soft: #fde2d8; /* ember 100 */
+  --ill-shadow: rgb(26 25 23 / 0.08); /* stone 900 at 8% */
+}
+
+.dark {
+  --ill-page: #11100f; /* stone 950 */
+  --ill-plate: #1a1917; /* stone 900 */
+  --ill-top: #2e2b28; /* stone 800 */
+  --ill-mid: #24221f; /* stone 850 */
+  --ill-mid-2: #24221f;
+  --ill-dark: #1a1917; /* stone 900 */
+  --ill-dark-2: #161513;
+  --ill-line: #c7c2bc; /* stone 300 */
+  --ill-line-soft: #625d57; /* stone 600 */
+  --ill-line-faint: #45413c; /* stone 700 */
+  --ill-live: #ec7650; /* ember 400 */
+  --ill-live-deep: #e2532d;
+  --ill-live-soft: #3a2018;
+  --ill-shadow: rgb(0 0 0 / 0.35);
+}
+
+/* The shared plate every figure sits in: Fig n, title, hint, readout. */
+.cove-plate {
+  position: relative;
+  background: var(--ill-plate);
+  border: 1px solid var(--cove-line);
+  border-radius: 24px;
+  corner-shape: squircle;
+}
+.cove-plate-corner {
+  position: absolute;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  line-height: 14px;
+  letter-spacing: 0.06em;
+  color: var(--cove-fg-muted);
+  white-space: nowrap;
+  pointer-events: none;
+}
+.cove-plate-corner[data-corner="fig"] { top: 16px; left: 18px; color: var(--cove-fg-secondary); }
+.cove-plate-corner[data-corner="title"] { top: 16px; right: 18px; text-transform: uppercase; letter-spacing: 0.12em; }
+.cove-plate-corner[data-corner="hint"] { bottom: 16px; left: 18px; text-transform: uppercase; letter-spacing: 0.12em; }
+.cove-plate-corner[data-corner="readout"] { bottom: 16px; right: 18px; color: var(--cove-fg-secondary); font-variant-numeric: tabular-nums; }
+@media (max-width: 480px) {
+  .cove-plate-corner[data-corner="hint"] { display: none; }
+}
+
+/* Anatomy kit tokens, mapped to Stone and Ember. */
+.cove-anatomy {
+  --anatomy-page: var(--ill-page);
+  --anatomy-card: var(--ill-plate);
+  --anatomy-paper: var(--ill-plate);
+  --anatomy-face: var(--ill-top);
+  --anatomy-top: var(--ill-top);
+  --anatomy-shade-0: var(--ill-dark-2);
+  --anatomy-shade-1: var(--ill-dark);
+  --anatomy-shade-2: var(--ill-mid-2);
+  --anatomy-shade-3: var(--ill-mid);
+  --anatomy-lit-top: var(--ill-live);
+  --anatomy-lit-shade: var(--ill-live-deep);
+  --anatomy-hi: var(--ill-line);
+  --anatomy-mid: var(--ill-line-soft);
+  --anatomy-lo: var(--ill-line-soft);
+  --anatomy-faint: var(--ill-line-faint);
+  --anatomy-lit: var(--ill-live);
+  --anatomy-halo: #1a1917;
+  --anatomy-halo-opacity: 0.1;
+  --anatomy-dot: var(--ill-line);
+  --anatomy-weight: 0.75px;
+  --anatomy-mono: var(--font-mono);
+}
+.dark .cove-anatomy {
+  --anatomy-halo: #000;
+  --anatomy-halo-opacity: 0.6;
+}

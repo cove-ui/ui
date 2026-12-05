@@ -1,4 +1,15 @@
 @import "tailwindcss";
 @import "../registry/cove/styles/cove.css";
+@import "../components/iso/iso.css";
+@import "./illustrations.css";
 
 @source "../registry";
+@source "../components";
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

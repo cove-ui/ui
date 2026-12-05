@@ -1,0 +1,35 @@
+.tp-plate { padding: 44px 12px 40px; }
+.tp-svg { display: block; width: 100%; height: auto; aspect-ratio: 640 / 430; overflow: visible; cursor: pointer; }
+.tp-svg:focus-visible { outline: 2px solid var(--cove-focus); outline-offset: 6px; border-radius: 12px; }
+.tp-svg .iso-face-text { font-weight: 500; }
+
+/* The stamped buttons are the one lit part. Their look follows the real Button variants. */
+.tp-btn .iso-fill { transition: fill 160ms ease; }
+.tp-btn .iso-top, .tp-btn .iso-shade, .tp-btn .iso-fill { transition: fill 160ms ease, stroke 160ms ease; }
+.tp-svg[data-variant="primary"] .tp-btn .iso-top { fill: var(--ill-live); }
+.tp-svg[data-variant="primary"] .tp-btn .iso-shade,
+.tp-svg[data-variant="primary"] .tp-btn .iso-fill { fill: var(--ill-live-deep); }
+.tp-svg[data-variant="primary"] .tp-btn .iso-edge { stroke: var(--ill-live-deep); }
+.tp-svg[data-variant="primary"] .tp-btn-label { stroke: #fff; stroke-width: 1.4px; }
+
+.tp-svg[data-variant="secondary"] .tp-btn .iso-top { fill: var(--ill-top); }
+.tp-svg[data-variant="secondary"] .tp-btn .iso-edge { stroke: var(--ill-live); stroke-width: 1.1px; }
+.tp-svg[data-variant="secondary"] .tp-btn-label { stroke: var(--ill-line); stroke-width: 1.4px; }
+
+.tp-svg[data-variant="soft"] .tp-btn .iso-top { fill: var(--ill-live-soft); }
+.tp-svg[data-variant="soft"] .tp-btn .iso-shade,
+.tp-svg[data-variant="soft"] .tp-btn .iso-fill { fill: color-mix(in srgb, var(--ill-live-soft), var(--ill-live) 22%); }
+.tp-svg[data-variant="soft"] .tp-btn .iso-edge { stroke: var(--ill-live); }
+.tp-svg[data-variant="soft"] .tp-btn-label { stroke: var(--ill-live-deep); stroke-width: 1.4px; }
+
+.tp-svg[data-variant="ghost"] .tp-btn .iso-top,
+.tp-svg[data-variant="ghost"] .tp-btn .iso-shade,
+.tp-svg[data-variant="ghost"] .tp-btn .iso-fill { fill: var(--ill-plate); }
+.tp-svg[data-variant="ghost"] .tp-btn .iso-edge { stroke: var(--ill-live); stroke-dasharray: 2 2.5; }
+.tp-svg[data-variant="ghost"] .tp-btn-label { stroke: var(--ill-live); stroke-width: 1.4px; }
+
+.tp-svg[data-variant="danger"] .tp-btn .iso-top { fill: var(--cove-danger); }
+.tp-svg[data-variant="danger"] .tp-btn .iso-shade,
+.tp-svg[data-variant="danger"] .tp-btn .iso-fill { fill: color-mix(in srgb, var(--cove-danger), #000 22%); }
+.tp-svg[data-variant="danger"] .tp-btn .iso-edge { stroke: color-mix(in srgb, var(--cove-danger), #000 22%); }
+.tp-svg[data-variant="danger"] .tp-btn-label { stroke: #fff; stroke-width: 1.4px; }

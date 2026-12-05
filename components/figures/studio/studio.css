@@ -1,0 +1,44 @@
+/* Stone and Ember three-tone set in the isometric-ops preset format:
+   top stone 0, left stone 100, right stone 200, ink stone 700, shadow stone 900 at 10%, accent ember 500. */
+.st-plate {
+  --st-top: var(--ill-top);
+  --st-left: var(--ill-mid);
+  --st-right: var(--ill-dark);
+  --st-ink: #45413c;
+  --st-ink-soft: var(--ill-line-soft);
+  --st-shadow: rgb(26 25 23 / 0.1);
+  padding: 40px 10px 38px;
+}
+.dark .st-plate {
+  --st-ink: var(--ill-line);
+  --st-shadow: rgb(0 0 0 / 0.45);
+}
+.st-svg { display: block; width: 100%; height: auto; aspect-ratio: 420 / 400; overflow: visible; }
+.st-svg rect, .st-svg path, .st-svg line, .st-svg ellipse, .st-svg polygon { vector-effect: non-scaling-stroke; }
+.st-box rect { stroke: var(--st-ink); stroke-width: 0.9; stroke-linejoin: round; }
+.st-top { fill: var(--st-top); }
+.st-left { fill: var(--st-left); }
+.st-right { fill: var(--st-right); }
+.st-shadow { fill: var(--st-shadow); filter: url(#st-soft); }
+.st-seam { stroke: var(--ill-line-faint); stroke-width: 0.8; }
+.st-rug { fill: var(--ill-mid); stroke: var(--st-ink-soft); stroke-width: 0.8; }
+.st-rug-line { fill: none; stroke: var(--ill-line-faint); stroke-width: 0.8; stroke-dasharray: 2 2; }
+.st-ink-soft { fill: none; stroke: var(--st-ink-soft); stroke-width: 0.8; stroke-linecap: round; }
+.st-window { fill: var(--ill-plate); stroke: var(--st-ink); stroke-width: 0.9; }
+.st-paper { fill: var(--ill-top); stroke: var(--st-ink-soft); stroke-width: 0.8; }
+.st-leaf { fill: var(--ill-mid-2); stroke: var(--st-ink); stroke-width: 0.8; }
+.st-bezel { fill: var(--ill-dark-2); }
+.dark .st-bezel { fill: #0c0b0a; }
+.st-canvas { fill: var(--ill-plate); }
+.st-frame { fill: var(--ill-top); stroke: var(--st-ink-soft); stroke-width: 0.6; }
+.st-panel { stroke: var(--ill-line-faint); stroke-width: 0.8; }
+.st-live-fill { fill: var(--ill-live); }
+.st-live-line { fill: none; stroke: var(--ill-live); stroke-width: 0.7; stroke-dasharray: 1.5 1.2; }
+.st-live-stroke { stroke: var(--ill-live); stroke-width: 1.1; stroke-linecap: round; }
+.st-on-live { stroke: #fff; stroke-width: 1.1; stroke-linecap: round; }
+.st-code-bg { fill: #1a1917; }
+.st-code { font-family: var(--font-mono); font-size: 5px; fill: #c7c2bc; }
+.st-code-live { fill: #ec7650; }
+.st-strip { fill: var(--ill-top); stroke: var(--st-ink-soft); stroke-width: 0.8; }
+.st-card { fill: var(--ill-top); stroke: var(--ill-live); stroke-width: 1.1; }
+.st-card-text { font-family: var(--font-mono); font-size: 4px; fill: var(--ill-live-deep); }
