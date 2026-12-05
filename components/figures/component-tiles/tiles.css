@@ -134,22 +134,18 @@ a.ct-link:focus-visible { outline: 2px solid var(--cove-focus); outline-offset: 
 }
 .ct-flat .ct-demo { display: none; }
 
-/* Below about 640px the isometric block becomes a flat grid of the same tiles. */
+/* On phones the block keeps its isometric view: the tiles stay a readable size and
+   the whole block is scaled down to fit the narrow plate. */
 @media (max-width: 639px) {
-  .ct-plate { padding: 44px 14px 46px; }
+  .ct-plate { padding: 36px 8px 40px; }
   .ct-block {
-    transform: none;
-    margin: 0;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    grid-auto-rows: 104px;
-    gap: 10px;
+    --t: 84px;
+    transform: scale(var(--ct-fit, 0.74)) rotateX(60deg) rotateZ(-45deg);
+    margin-block: -78px -52px;
   }
-  .ct-tile { grid-row: auto; grid-column: auto; order: var(--order); width: auto; height: auto; transform: none; box-shadow: none; }
-  .ct-tile::before,
-  .ct-tile::after { display: none; }
-  .ct-link { border-radius: 18px; corner-shape: squircle; border-color: var(--cove-line); }
-  .ct-ember .ct-link { box-shadow: inset 0 -3px 0 var(--ill-live); }
-  .ct-flat .ct-link { border-radius: 18px; }
+}
+@media (max-width: 399px) {
+  .ct-block { --ct-fit: 0.66; margin-block: -88px -62px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
