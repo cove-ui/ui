@@ -287,9 +287,11 @@ export default function Page() {
         {/* Roadmap */}
         <Section id="roadmap" className="border-t border-line">
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,4fr)_minmax(0,8fr)] lg:gap-14">
-            <SectionHeader id="roadmap" eyebrow="Roadmap" title="Where Cove is, honestly">
-              <p>Three phases done, the Figma foundations waiting on a connection, and the rest still ahead. v1 means about 18 components and three real screens.</p>
-            </SectionHeader>
+            <div className="lg:sticky lg:top-24 lg:self-start">
+              <SectionHeader id="roadmap" eyebrow="Roadmap" title="Where Cove is, honestly">
+                <p>Three phases done, the Figma foundations waiting on a connection, and the rest still ahead. v1 means about 18 components and three real screens.</p>
+              </SectionHeader>
+            </div>
             <Card className="p-0 sm:p-0">
               <ol className="divide-y divide-line">
                 {PHASES.map((phase) => (

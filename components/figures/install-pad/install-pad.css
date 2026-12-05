@@ -1,5 +1,6 @@
 .ip-plate { padding: 40px 10px 38px; }
 .ip-svg { display: block; width: 100%; height: auto; aspect-ratio: 420 / 336; overflow: visible; cursor: pointer; touch-action: manipulation; user-select: none; -webkit-user-select: none; }
+.ip-svg:focus { outline: none; }
 .ip-svg:focus-visible { outline: 2px solid var(--cove-focus); outline-offset: 6px; border-radius: 12px; }
 .ip-face { fill: var(--ill-top); stroke: var(--ill-line); stroke-width: 1; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
 .ip-front { fill: var(--ill-mid-2); }

@@ -1,5 +1,6 @@
 .tp-plate { padding: 44px 12px 40px; }
 .tp-svg { display: block; width: 100%; height: auto; aspect-ratio: 640 / 430; overflow: visible; cursor: pointer; }
+.tp-svg:focus { outline: none; }
 .tp-svg:focus-visible { outline: 2px solid var(--cove-focus); outline-offset: 6px; border-radius: 12px; }
 .tp-svg .iso-face-text { font-weight: 500; }
 
