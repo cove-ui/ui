@@ -55,7 +55,7 @@ const FIGMA_PAGES = [
   { name: "Use cases", text: "Settings and billing, an analytics dashboard, sign-in and onboarding, in light and dark" },
 ];
 
-type Status = "done" | "waiting" | "next" | "planned" | "later";
+type Status = "done" | "progress" | "waiting" | "next" | "planned" | "later";
 const PHASES: { n: number; title: string; text: string; status: Status }[] = [
   { n: 0, title: "Decide", text: "Name, colour, type and what to borrow", status: "done" },
   { n: 1, title: "Foundations spec", text: "Ramps, semantic map, radius, type, spacing, contrast checks", status: "done" },
@@ -65,13 +65,14 @@ const PHASES: { n: number; title: string; text: string; status: Status }[] = [
   { n: 5, title: "Batch 2", text: "Forms, plus the Settings and billing screen", status: "planned" },
   { n: 6, title: "Batch 3", text: "Navigation and display, plus the Analytics dashboard", status: "planned" },
   { n: 7, title: "Batch 4", text: "Overlays, plus Sign-in and onboarding", status: "planned" },
-  { n: 8, title: "Docs site", text: "A page per component: preview, install, code, props, accessibility", status: "planned" },
+  { n: 8, title: "Docs site", text: "Live with the five built components; each new batch adds its pages", status: "progress" },
   { n: 9, title: "Launch", text: "README, screenshots, changelog and the v1.0 tag", status: "planned" },
   { n: 10, title: "After launch", text: "A thin cove-ui CLI wrapper, more components, a Figma Community file", status: "later" },
 ];
 
 const STATUS: Record<Status, { label: string; tone: "success" | "warning" | "brand" | "neutral" }> = {
   done: { label: "Done", tone: "success" },
+  progress: { label: "In progress", tone: "brand" },
   waiting: { label: "Waiting on Figma", tone: "warning" },
   next: { label: "Next", tone: "brand" },
   planned: { label: "Planned", tone: "neutral" },
@@ -349,7 +350,7 @@ export default function Page() {
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,4fr)_minmax(0,8fr)] lg:gap-14">
             <div className="lg:sticky lg:top-24 lg:self-start">
               <SectionHeader id="roadmap" eyebrow="Roadmap" title="Where Cove is, honestly">
-                <p>Three phases done, the Figma foundations waiting on a connection, and the rest still ahead. v1 means about 18 components and three real screens.</p>
+                <p>Three phases done, the docs under way, the Figma foundations waiting on a connection, and the rest still ahead. v1 means about 18 components and three real screens.</p>
               </SectionHeader>
             </div>
             <Card className="p-0 sm:p-0">
